@@ -1,14 +1,14 @@
 {
   "sources": {
     "spamhaus-drop": {
-      "count": 1756
+      "count": 1755
     },
     "spamhaus-edrop": {
       "count": 0
     },
     "tor-exit-v4": {
-      "count": 1342
+      "count": 1354
     }
   },
-  "updated_at": "2026-12-14T07:56:37Z"
+  "updated_at": "2026-12-15T05:11:42Z"
 }
