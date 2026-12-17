@@ -7,8 +7,8 @@
       "count": 0
     },
     "tor-exit-v4": {
-      "error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "count": 1375
     }
   },
-  "updated_at": "2026-12-16T21:45:29Z"
+  "updated_at": "2026-12-17T02:27:44Z"
 }
