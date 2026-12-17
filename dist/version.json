@@ -1,14 +1,14 @@
 {
   "sources": {
     "spamhaus-drop": {
-      "count": 1751
+      "count": 1759
     },
     "spamhaus-edrop": {
       "count": 0
     },
     "tor-exit-v4": {
-      "count": 1379
+      "error": "<urlopen error [Errno 104] Connection reset by peer>"
     }
   },
-  "updated_at": "2026-12-17T09:54:02Z"
+  "updated_at": "2026-12-17T16:37:07Z"
 }
