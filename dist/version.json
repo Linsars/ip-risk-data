@@ -1,7 +1,7 @@
 {
   "sources": {
     "spamhaus-drop": {
-      "count": 1767
+      "count": 1766
     },
     "spamhaus-edrop": {
       "count": 0
@@ -10,5 +10,5 @@
       "count": 1344
     }
   },
-  "updated_at": "2026-12-27T07:17:23Z"
+  "updated_at": "2026-12-27T15:21:56Z"
 }
